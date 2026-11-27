@@ -344,6 +344,11 @@
       font-size: clamp(0.92rem, 3.8vw, 1rem);
       line-height: 1.8;
       color: var(--text);
+      margin-bottom: 0.85rem;
+    }
+
+    .transcription p:last-child {
+      margin-bottom: 0;
     }
 
     /* ── Footer ── */
@@ -383,14 +388,13 @@
     <header>
       <p class="label">Circuito Urbano · Audiodescrição</p>
       <h1>Muro 2</h1>
+      <p style="color: var(--accent); font-size: 0.95rem; font-weight: 600; margin-top: 0.35rem;">Fé, União e Educação — Oswaldo Soares</p>
     </header>
 
     <!--
-      ÁUDIO: Substitua o "src" pelo link público do arquivo.
-        GitHub Pages → src=""
-        URL externa  → src="https://exemplo.com/audio/muro2.wav"
+      ÁUDIO: Osvaldo.mp4 (áudio da audiodescrição do Muro 2)
     -->
-    <audio id="audioPlayer" src="" preload="auto"></audio>
+    <audio id="audioPlayer" src="Osvaldo.mp4" preload="auto"></audio>
 
     <div class="player-card" role="region" aria-label="Player de audiodescrição">
 
@@ -423,13 +427,21 @@
     </div>
 
     <!--
-      TRANSCRIÇÃO: Substitua pelo texto real da audiodescrição.
+      TRANSCRIÇÃO DA AUDIODESCRIÇÃO
     -->
     <section class="transcription" aria-label="Transcrição da audiodescrição">
       <h2>Transcrição</h2>
-      <p id="transcriptionText">
-        Audiodescrição do Muro 2 — Circuito Urbano: Em um painel vertical de grandes proporções, tons vibrantes de azul e dourado retratam elementos da natureza e da convivência na cidade. No centro da composição, figuras estilizadas se conectam através de linhas fluidas que percorrem toda a extensão do mural, simbolizando o movimento constante e a diversidade urbana.
-      </p>
+      <div id="transcriptionText">
+        <p>Olá, você está ouvindo a apresentação do mural número 2, intitulado <strong>Fé, União e Educação</strong>, realizada por mim, Oswaldo Soares, como parte do projeto Circuito Urbano: Arte nos Territórios de Dourados.</p>
+        <p>Essa pintura mescla as estéticas mural e grafite, utilizando contornos marcados em algumas partes, pouco uso de sombras e tipografia estilizada. A composição segue uma linha temporal visual da esquerda para a direita.</p>
+        <p>À esquerda, temos uma capela simples de alvenaria em tons claros e terrosos, com uma cruz no topo da fachada e uma entrada em arco com três degraus. Atrás, um sol radiante emite feixes de luz estilizados que iluminam o início da cena.</p>
+        <p>Ao centro, uma pequena sala rústica, construída com tábuas de madeira e um telhado simples, tem a parte frontal aberta, revelando seu interior. Dentro dele, seis crianças sentadas em carteiras de madeira estudam sob a orientação de um professor que é um padre e uma professora que está em pé. Na frente da sala e no alto, está uma faixa que exibe a inscrição: <em>Escola Vila Formosa</em>.</p>
+        <p>À direita, em perspectiva ascendente, surge a fachada atual e colorida da escola de alvenaria, pintada em azul vibrante e amarelo, com muros nos mesmos tons e um portão de entrada moderno.</p>
+        <p>No topo central, destaca-se o texto em estilo de letras grafite com relevo e contorno escuro: <em>"Origem na Fé e na União"</em>, sendo <em>"Origem na"</em> em degradê azul-celeste e azul-petróleo, e <em>"Fé e na União"</em> em degradê amarelo e laranja.</p>
+        <p>Dois livros abertos flutuam entre o centro e a direita, servindo como elo visual entre o passado e o presente.</p>
+        <p>O conceito central da ilustração é a memória histórica, pertencimento comunitário e transformação através da educação.</p>
+        <p>Grato por sua atenção e visita a esta obra, e também por ouvir essa descrição. Até breve!</p>
+      </div>
     </section>
 
     <footer>Use fones de ouvido para uma melhor experiência.</footer>
