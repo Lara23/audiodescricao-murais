@@ -1,10 +1,10 @@
 ﻿Audiodescrição do Muro 2 — Circuito Urbano: Arte nos Territórios de Dourados
 Obra: Fé, União e Educação
-Artista: Oswaldo Soares
+Artista: Osvaldo Soares
 
 Transcrição do Áudio:
 
-Olá, você está ouvindo a apresentação do mural número 2, intitulado Fé, União e Educação, realizada por mim, Oswaldo Soares, como parte do projeto Circuito Urbano: Arte nos Territórios de Dourados.
+Olá, você está ouvindo a apresentação do mural número 2, intitulado Fé, União e Educação, realizada por mim, Osvaldo Soares, como parte do projeto Circuito Urbano: Arte nos Territórios de Dourados.
 
 Essa pintura mescla as estéticas mural e grafite, utilizando contornos marcados em algumas partes, pouco uso de sombras e tipografia estilizada. A composição segue uma linha temporal visual da esquerda para a direita.
 
